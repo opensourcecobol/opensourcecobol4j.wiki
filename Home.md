@@ -4,7 +4,7 @@ Welcome to the opensourcecobol4j wiki!
 
 ### 必要なソフトウェアをインストール
 ```
-dnf install -y gcc gcc-devel gcc-c++ make bison flex gmp-devel ncurses-devel java-11-openjdk java-11-openjdk-devel
+dnf install -y gcc gcc-c++ make bison flex gmp-devel ncurses-devel java-11-openjdk java-11-openjdk-devel
 ```
 ### cobol4jをダウンロードしてインストール
 vbisamは必要ないかもしれないが、念のため
