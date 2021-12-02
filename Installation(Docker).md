@@ -1,7 +1,7 @@
 The docker container for opensource COBOL 4j is available.
 
 ```bash
-docker pull opensourcecobol/opensourcecobol4j:1.0.0
+docker pull opensourcecobol/opensourcecobol4j:1.0.2
 ```
 
 Execute the following commands in order to run the "Hello World" COBOL program.
@@ -11,7 +11,7 @@ Execute the following commands in order to run the "Hello World" COBOL program.
 $ cd /root/cobol_sample
 
 # Translate COBOL to Java and compile the Java source file.
-$ cobc -m HELLO.cbl
+$ cobc HELLO.cbl
 
 # The cobc compiler produces HELLO.java and HELLO.class
 $ ls
