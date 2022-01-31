@@ -1,7 +1,7 @@
 opensource COBOL 4jをインストールしたDockerコンテナを利用できます.
 
 ```bash
-docker pull opensourcecobol/opensourcecobol4j:1.0.0
+docker pull opensourcecobol/opensourcecobol4j:1.0.3
 ```
 
 コンテナ内で以下のコマンドを実行することで,COBOLの"Hello World"プログラムをコンパイル&実行できます。
