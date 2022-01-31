@@ -1,7 +1,7 @@
 The docker container for opensource COBOL 4j is available.
 
 ```bash
-docker pull opensourcecobol/opensourcecobol4j:1.0.2
+docker pull opensourcecobol/opensourcecobol4j:1.0.3
 ```
 
 Execute the following commands in order to run the "Hello World" COBOL program.
