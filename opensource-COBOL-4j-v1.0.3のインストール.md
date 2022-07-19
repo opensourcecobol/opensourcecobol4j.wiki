@@ -1,5 +1,4 @@
 opensource COBOL 4jはCentOS8での動作を確認しています。  
-Installation manual written in English is [here](https://github.com/opensourcecobol/opensourcecobol4j/wiki/Installation).
 
 # 手動インストール
 
