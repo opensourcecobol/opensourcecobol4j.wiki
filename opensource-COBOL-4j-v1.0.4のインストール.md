@@ -9,7 +9,7 @@ opensource COBOL 4j v1.0.4はUbuntuで動作を確認しています.
 ```
 sudo apt-get update
 sudo apt-get install default-jdk
-sudo apt-get install -y build-essential bison flex gettext texinfo
+sudo apt-get install -y build-essential bison flex gettext texinfo libgmp-dev autoconf
 ```
 
 ## SQLite JDBC Driverのインストール
