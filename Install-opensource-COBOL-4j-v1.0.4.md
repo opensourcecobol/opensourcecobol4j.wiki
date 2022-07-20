@@ -9,7 +9,7 @@ Run the following command.
 ```
 sudo apt-get update
 sudo apt-get install default-jdk
-sudo apt-get install -y build-essential bison flex gettext texinfo
+sudo apt-get install -y build-essential bison flex gettext texinfo libgmp-dev autoconf
 ```
 
 ## Install SQLite JDBC Driver
