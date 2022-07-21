@@ -41,4 +41,28 @@ cp libcobj/build/libcobj.jar ~/.java_lib
 
 # Dockerによるインストール
 
-opensource COBOL 4j v1.0.4のDockerイメージは近日公開予定.
+# Dokcerによるインストール
+
+下記のコマンドで、opensource COBOL 4jをインストールしたDockerイメージをダウンロードできる。
+
+```bash
+docker pull opensourcecobol/opensourcecobol4j:1.0.4
+```
+
+コンテナ内で下記のコマンドを実行すると、Hello Worldプログラムをコンパイル&実行できる。
+
+``` bash
+# Move to the sample directory
+$ cd /root/cobol_sample
+
+# Translate COBOL to Java and compile the Java source file.
+$ cobc HELLO.cbl
+
+# The cobc compiler produces HELLO.java and HELLO.class
+$ ls
+HELLO.cbl  HELLO.class  HELLO.java
+
+# Run "Hello World"
+$ java HELLO
+HELLO WORLD!
+```
