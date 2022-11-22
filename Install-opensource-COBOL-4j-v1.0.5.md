@@ -21,7 +21,7 @@ curl -L -o ~/.java_lib/sqlite.jar https://github.com/xerial/sqlite-jdbc/releases
 export CLASSPATH=":$HOME/.java_lib/sqlite.jar"
 ```
 
-## Install opensource COBOL 4j
+## Install opensource COBOL 4J
 
 ```
 curl -L -o opensourcecobol4j-v1.0.5.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.5.tar.gz
