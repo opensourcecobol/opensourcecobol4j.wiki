@@ -1,4 +1,4 @@
-We have confirmed that opensource COBOL 4J v1.0.6 works on Ubuntu.  
+We have confirmed that opensource COBOL 4J v1.0.6 works on Ubuntu and AlmaLinux.  
 
 # Manual install
 
