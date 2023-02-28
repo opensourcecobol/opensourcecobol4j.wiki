@@ -1,4 +1,5 @@
 # Installation/インストール方法
+* [Install opensource COBOL 4J v1.0.8](https://github.com/opensourcecobol/opensourcecobol4j/wiki/Install-opensource-COBOL-4j-v1.0.8)
 * [Install opensource COBOL 4J v1.0.7](https://github.com/opensourcecobol/opensourcecobol4j/wiki/Install-opensource-COBOL-4j-v1.0.7)
 * [Install opensource COBOL 4J v1.0.6](https://github.com/opensourcecobol/opensourcecobol4j/wiki/Install-opensource-COBOL-4j-v1.0.6)
 * [Install opensource COBOL 4J v1.0.5](https://github.com/opensourcecobol/opensourcecobol4j/wiki/Install-opensource-COBOL-4j-v1.0.5)
