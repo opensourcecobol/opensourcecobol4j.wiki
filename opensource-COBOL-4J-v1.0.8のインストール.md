@@ -40,7 +40,7 @@ sudo make isntall
 
 # Dockerによるインストール
 
-下記のコマンドで、opensource COBOL 4JをインストールしたDockerイメージをダウンロードできる。(現在準備中。すぐに対応予定)
+下記のコマンドで、opensource COBOL 4JをインストールしたDockerイメージをダウンロードできる。
 
 ```bash
 docker pull opensourcecobol/opensourcecobol4j:1.0.8
