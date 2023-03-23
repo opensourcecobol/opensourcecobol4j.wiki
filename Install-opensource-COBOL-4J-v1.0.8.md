@@ -29,7 +29,7 @@ tar zxvf opensourcecobol4j-v1.0.8.tar.gz
 cd opensourcecobol4j-v1.0.8
 ./configure --prefix=/usr/
 make
-sudo make isntall
+sudo make install
 ```
 
 ## Set $CLASSPATH
