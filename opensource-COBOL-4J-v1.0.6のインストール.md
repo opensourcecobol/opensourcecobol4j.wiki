@@ -31,7 +31,7 @@ tar zxvf opensourcecobol4j-v1.0.6.tar.gz
 cd opensourcecobol4j-v1.0.6
 ./configure --prefix=/usr/
 make
-sudo make isntall
+sudo make install
 ```
 
 ## $CLASSPATHの設定
@@ -53,7 +53,7 @@ docker pull opensourcecobol/opensourcecobol4j:1.0.6
 $ cd /root/cobol_sample
 
 # Translate COBOL to Java and compile the Java source file.
-$ cobc HELLO.cbl
+$ cobj HELLO.cbl
 
 # Run "Hello World"
 $ java HELLO
