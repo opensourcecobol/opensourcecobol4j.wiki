@@ -29,7 +29,7 @@ tar zxvf opensourcecobol4j-v1.0.4.tar.gz
 cd opensourcecobol4j-v1.0.4
 ./configure --prefix=/usr/
 make
-sudo make isntall
+sudo make install
 cp libcobj/build/libcobj.jar ~/.java_lib
 ```
 
@@ -53,7 +53,7 @@ Execute the following commands in order to run the "Hello World" COBOL program.
 $ cd /root/cobol_sample
 
 # Translate COBOL to Java and compile the Java source file.
-$ cobc HELLO.cbl
+$ cobj HELLO.cbl
 
 # The cobc compiler produces HELLO.java and HELLO.class
 $ ls
