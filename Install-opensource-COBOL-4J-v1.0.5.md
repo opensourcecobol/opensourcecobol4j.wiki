@@ -29,7 +29,7 @@ tar zxvf opensourcecobol4j-v1.0.5.tar.gz
 cd opensourcecobol4j-v1.0.5
 ./configure --prefix=/usr/
 make
-sudo make isntall
+sudo make install
 cp libcobj/build/libcobj.jar ~/.java_lib
 ```
 
