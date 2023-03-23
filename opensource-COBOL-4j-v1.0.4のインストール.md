@@ -31,7 +31,7 @@ tar zxvf opensourcecobol4j-v1.0.4.tar.gz
 cd opensourcecobol4j-v1.0.4
 ./configure --prefix=/usr/
 make
-sudo make isntall
+sudo make install
 cp libcobj/build/libcobj.jar ~/.java_lib
 ```
 
@@ -56,7 +56,7 @@ docker pull opensourcecobol/opensourcecobol4j:1.0.4
 $ cd /root/cobol_sample
 
 # Translate COBOL to Java and compile the Java source file.
-$ cobc HELLO.cbl
+$ cobj HELLO.cbl
 
 # The cobc compiler produces HELLO.java and HELLO.class
 $ ls
