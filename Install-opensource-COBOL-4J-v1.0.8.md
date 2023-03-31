@@ -24,7 +24,7 @@ export CLASSPATH=":$HOME/.java_lib/sqlite.jar"
 ## Install opensource COBOL 4J
 
 ```
-curl -L -o opensourcecobol4j-v1.0.8.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.7.tar.gz
+curl -L -o opensourcecobol4j-v1.0.8.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.8.tar.gz
 tar zxvf opensourcecobol4j-v1.0.8.tar.gz
 cd opensourcecobol4j-v1.0.8
 ./configure --prefix=/usr/
