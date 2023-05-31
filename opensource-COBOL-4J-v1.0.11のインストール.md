@@ -1,4 +1,4 @@
-opensource COBOL 4J v1.0.10はUbuntuとAlmaLinuxで動作を確認しています.  
+opensource COBOL 4J v1.0.11はUbuntuとAlmaLinuxで動作を確認しています.  
 
 # 手動インストール
 
@@ -26,9 +26,9 @@ export CLASSPATH=":$HOME/.java_lib/sqlite.jar"
 下記のコマンドを実行する
 
 ```
-curl -L -o opensourcecobol4j-v1.0.10.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.10.tar.gz
-tar zxvf opensourcecobol4j-v1.0.10.tar.gz
-cd opensourcecobol4j-v1.0.10
+curl -L -o opensourcecobol4j-v1.0.11.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.11.tar.gz
+tar zxvf opensourcecobol4j-v1.0.11.tar.gz
+cd opensourcecobol4j-v1.0.11
 ./configure --prefix=/usr/
 make
 sudo make install
@@ -40,10 +40,10 @@ sudo make install
 
 # Dockerによるインストール
 
-下記のコマンドで、opensource COBOL 4JをインストールしたDockerイメージをダウンロードできる。
+opensource COBOL 4J v1.0.11をインストールしたDockerイメージを近日公開予定。
 
 ```bash
-docker pull opensourcecobol/opensourcecobol4j:1.0.10
+docker pull opensourcecobol/opensourcecobol4j:1.0.11
 ```
 
 コンテナ内で下記のコマンドを実行すると、Hello Worldプログラムをコンパイル&実行できる。
