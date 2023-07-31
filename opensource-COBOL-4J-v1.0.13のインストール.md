@@ -39,7 +39,7 @@ sudo make install
 
 # Dockerによるインストール
 
-opensource COBOL 4J v1.0.13をインストールしたDockerイメージは近日中に利用可能となる。
+opensource COBOL 4J v1.0.13をインストールしたDockerイメージが利用可能である.
 
 ```bash
 docker pull opensourcecobol/opensourcecobol4j:1.0.13
