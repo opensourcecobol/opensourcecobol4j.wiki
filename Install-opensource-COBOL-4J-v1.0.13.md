@@ -38,7 +38,7 @@ Add /usr/lib/opensourcecobol4j/libcobj.jar and ~/.java_lib/sqlite.jar to the env
 # Install with Docker
 
 
-The docker container for opensource COBOL 4J will be available soon.
+The docker container for opensource COBOL 4J is available.
 
 ```bash
 docker pull opensourcecobol/opensourcecobol4j:1.0.13
