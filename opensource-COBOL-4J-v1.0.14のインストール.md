@@ -1,4 +1,4 @@
-opensource COBOL 4J v1.0.13はUbuntuとAlmaLinuxで動作を確認しています.  
+opensource COBOL 4J v1.0.14はUbuntuとAlmaLinuxで動作を確認しています.  
 
 # 手動インストール
 
