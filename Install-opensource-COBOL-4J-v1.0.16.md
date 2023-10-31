@@ -17,7 +17,6 @@ sudo apt-get install -y default-jdk build-essential bison flex gettext texinfo l
 curl -L -o opensourcecobol4j-v1.0.16.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.16.tar.gz
 tar zxvf opensourcecobol4j-v1.0.16.tar.gz
 cd opensourcecobol4j-v1.0.16
-curl -L -o libcobj/sqlite-jdbc/sqlite.jar https://github.com/xerial/sqlite-jdbc/releases/download/3.36.0.3/sqlite-jdbc-3.36.0.3.jar
 ./configure --prefix=/usr/
 make
 sudo make install
@@ -25,7 +24,7 @@ sudo make install
 
 ## Set $CLASSPATH
 
-Add `/usr/lib/opensourcecobol4j/libcobj.jar` and `/usr/lib/opensourcecobol4j/sqlite.jar` to the environment variable $CLASSPATH.
+Add `/usr/lib/opensourcecobol4j/libcobj.jar` to the environment variable $CLASSPATH.
 
 # Install with Docker
 
