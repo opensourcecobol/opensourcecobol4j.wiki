@@ -18,7 +18,7 @@ sudo apt-get install -y default-jdk build-essential bison flex gettext texinfo l
 ```
 curl -L -o opensourcecobol4j-v1.0.16.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.16.tar.gz
 tar zxvf opensourcecobol4j-v1.0.16.tar.gz
-cd opensourcecobol4j-v1.0.16
+cd opensourcecobol4j-1.0.16
 ./configure --prefix=/usr/
 make
 sudo make install
