@@ -25,7 +25,7 @@ export CLASSPATH=":$HOME/.java_lib/sqlite.jar"
 ```
 curl -L -o opensourcecobol4j-v1.0.12.tar.gz https://github.com/opensourcecobol/opensourcecobol4j/archive/refs/tags/v1.0.12.tar.gz
 tar zxvf opensourcecobol4j-v1.0.12.tar.gz
-cd opensourcecobol4j-v1.0.12
+cd opensourcecobol4j-1.0.12
 ./configure --prefix=/usr/
 make
 sudo make install
